@@ -1,0 +1,23 @@
+{
+  "name": "interdimensional-cable",
+  "version": "0.2.0",
+  "private": true,
+  "description": "A tiny television you can play together.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "test": "node --test --test-concurrency=1 tests/*.test.mjs",
+    "build": "node build.mjs",
+    "check": "node build.mjs --check",
+    "visit": "node examples/two-shores.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "three": "0.170.0"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.10"
+  }
+}

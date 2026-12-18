@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>X marks the spot · Fieldbook</title>
+<style>:root{font:16px/1.5 -apple-system,BlinkMacSystemFont,system-ui,sans-serif;color:#f3eee4;background:#091723;--line:#abcad12f;--amber:#ffcf8f;--mint:#a5e3d9;color-scheme:dark}*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse 700px 360px at 35% -32px,#174852,transparent),linear-gradient(120deg,#0c2230,#091723 75%);min-height:100svh}
+main{width:min(100%,670px);margin:auto;padding:23px clamp(15px,5vw,32px) 28px}
+.eyebrow{font:600 .69rem/1.3 system-ui;letter-spacing:.17em;text-transform:uppercase;display:flex;align-items:center;gap:.8em;color:var(--mint)}
+.eyebrow i{display:block;background:var(--amber);width:.56rem;height:.56rem;transform:rotate(45deg)}
+.eyebrow span{margin-left:auto;letter-spacing:.095em;color:#b7cbcc;text-align:right}
+.sky{margin:-4px -4% 1px;color:var(--mint);overflow:hidden;height:clamp(60px,19vw,100px)}
+svg{width:100%;height:100%}.beacon{animation:shine 2.7s ease-in-out infinite alternate;filter:drop-shadow(0 0 7px #ffc97788)}
+@keyframes shine{from{opacity:.55}to{opacity:1}}
+h1,h2{margin:0;font:normal clamp(29px,8.9vw,48px)/1.04 Georgia,serif;letter-spacing:-.04em}
+h2{font-size:clamp(22px,6vw,31px);line-height:1.1;margin:12px 0}
+p{margin:.54em 0 1.15em;color:#d1dfe2;font-size:.94rem}
+nav,.row,.field,#pending{display:flex;align-items:center;justify-content:space-between;gap:.6rem;flex-wrap:wrap}
+nav{border-bottom:1px solid var(--line);margin-bottom:16px}
+button,a,summary{touch-action:manipulation;color:var(--mint);cursor:pointer;font:600 .87rem system-ui}
+button{min-height:42px;background:none;border:1px solid var(--line);border-radius:9px;padding:9px 12px}
+button[aria-pressed]{border:0;padding:8px 2px;border-radius:0;border-bottom:2px solid transparent}
+[aria-pressed=true]{color:var(--amber);border-bottom-color:var(--amber)!important}
+button:disabled{color:#829597;cursor:default}.primary{background:var(--amber);color:#0c2230;border:0;flex:1}
+a{text-underline-offset:3px}button:hover,a:hover{filter:brightness(1.12)}
+label{display:block;margin:16px 0 6px;font-size:.85rem;font-weight:620;color:#ebe7d9}
+.field label{margin:0}.field{margin:16px 0 6px}
+textarea,input,select{font:inherit;font-size:1rem;line-height:1.4;width:100%;padding:11px 12px;color:#f1f9f8;background:#05152191;border:1px solid #87afb757;border-radius:9px;resize:vertical}
+::placeholder{color:#91aab4}textarea{display:block}
+#question{margin:0 0 22px}article{margin:22px 0 17px;padding:19px 0 14px;border-block:1px solid var(--line)}
+details{margin-top:10px;padding:6px 0}#try{margin:9px 0 8px}#transfer{color:var(--amber);margin-bottom:0}
+summary{padding-block:6px;font-weight:500;color:var(--amber)}
+footer{margin-top:22px;color:#9db4bd;font-size:.79rem}#msg:empty{display:none}
+#msg,#pending{margin:12px 0;padding:10px 13px;border-left:2px solid var(--amber);background:#ffe2b60e;font-size:.89rem;color:var(--amber)}
+#list article{margin:0 0 15px;border-top:0;overflow-wrap:anywhere}#list input{width:20px;height:20px;vertical-align:middle;accent-color:var(--amber)}
+#list label{margin:0;cursor:pointer}#list button{color:#ffe1ac}
+:focus-visible{outline:3px solid #ffcb7c;outline-offset:3px}.sr{position:absolute;left:-10000px}
+[hidden]{display:none!important}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+@media(min-width:850px){main{padding-top:32px}.sky{height:92px}h1{font-size:47px}article{margin-top:26px}}
+</style>
+</head>
+<body>
+<main>
+<header><div class="eyebrow"><i></i> FIELD NOTES <span>01</span></div>
+<div class="sky" aria-hidden="true"><svg viewBox="0 0 400 102" fill="none">
+<g stroke="currentColor" stroke-width=".7"><path d="M-20 87Q65 32 151 72T309 47Q356 11 430 23"/><path d="M-20 93Q61 42 149 78T308 54Q358 18 430 29"/><path d="M-20 96Q44 52 142 83T310 61Q367 23 430 37"/></g>
+<path stroke="#ffcc86" stroke-width=".8" d="M-20 72Q57 96 119 42T275 46Q314 89 436 17" stroke-dasharray="3 6"/>
+<g class="beacon"><path fill="#ffe4a9" d="m119 26 3 13 11 3-11 3-3 13-3-13-11-3 11-3z"/><circle cx="119" cy="42" r="21" stroke="#ffce82" opacity=".5"/></g>
+<path fill="#abefe6" d="m278 32 2 10 10 2-10 3-2 9-2-9-11-3 11-2z"/>
+<path stroke="#ffc477" stroke-width="2" d="m332 45 12 15m-14-2 16-12"/>
+</svg></div>
+<h1>X marks the spot</h1>
+<p id="lede">Drag a post link here or paste it below. Leave the rest of your feed where it is.</p>
+</header>
+<nav><button id="new" aria-pressed="true">A discovery</button><button id="book" aria-pressed="false">Notebook <span id="count">0</span></button></nav>
+<div id="msg" role="status"></div>
+<div id="pending" hidden><span>Another spot is waiting.</span> <button id="switch">Replace draft</button><button id="ignore">Dismiss</button></div>
+<section id="study">
+<div class="field"><label for="source">Post on X</label><a id="jump" href="https://x.com/home" rel="noreferrer noopener" target="_blank">Open X ↗</a></div>
+<input type="url" id="source" autocomplete="off" spellcheck="false" placeholder="https://x.com/…/status/…" maxlength="2048">
+<label for="quote">What caught your eye?</label><textarea id="quote" maxlength="420" placeholder="A detail, a claim, or a few words you selected…" rows="3"></textarea>
+<article>
+<div class="eyebrow"><b>Chai</b> <span id="kind">Discovery</span></div>
+<h2 id="ask"></h2><label for="question" class="sr">Your question</label><textarea id="question" rows="2" placeholder="Write a question or keep Chai’s." maxlength="420"></textarea>
+<div class="eyebrow"><b>Mei</b> <span>One experiment</span></div><p id="try"></p>
+<details id="detail"><summary>What happened?</summary><label for="outcome">Result</label><textarea id="outcome" maxlength="420" rows="3"></textarea>
+<label for="decision">Next move</label>
+<select id="decision"><option value="try">Try it</option><option value="revise">Revise and repeat</option><option value="keep">Keep it</option><option value="drop">Let it go</option></select>
+<p id="transfer"></p></details>
+</article>
+<div class="row"><button class="primary" id="save">Keep in this notebook</button><button id="reset">Clear</button></div>
+</section>
+<section id="archive" hidden><div id="list"></div>
+<div class="row"><button id="download">Export selected</button><button id="erase">Remove selected</button></div></section>
+<footer>Private by default. The prompts use local rules. No post is fetched or verified. Saved notes stay in this browser. Export only what you want to share.</footer>
+</main>
+<script>(()=>{function f(e){if(typeof e!="string"||e.length>2048)return"";let t=/^https:\/\/(?:www\.|mobile\.)?(?:twitter\.com|x\.com)\/([a-z0-9_]{1,15}|i\/web)\/status\/([1-9]\d{0,19})(?:\/(?:photo|video)\/[1-4])?\/?(?:[?#]\S*)?$/i.exec(e.trim());return!t||["messages","i","chat","settings","notifications","home","compose"].includes(t[1].toLowerCase())?"":"https://x.com/"+t[1]+"/status/"+t[2]}function m(e,t=420){return typeof e=="string"?e.replace(/[\u0000-\u001f\u007f-\u009f\u202a-\u202e\u2066-\u2069]/g," ").replace(/\s+/g," ").trim().slice(0,t).replace(/[\uD800-\uDBFF]$/,""):""}function q(e){let t=m(e,841).toLowerCase();return/\b(benchmark|score|best|sota|evaluation|beats|accuracy|faster|times faster|fps)\b|\d+\s*%/.test(t)?["Benchmark","What did they compare, on which examples?","Find the original results. Match the baseline, inputs and budget. Try one fresh example.","Repeat with a different example and record any loss."]:/\b(paper|arxiv|model|training|gradient|dataset|learn|trained|research)\b/.test(t)?["Paper","Which claim would survive a smaller example?","Find the paper and one limit the post left out. Try a small case, then change one assumption.","Apply that rule to a different task before you keep it."]:/\b(physics|combat|motion|flight|game|animation|swing|jump|movement|speed)\b/.test(t)?["Movement","Where did you first feel the weight shift?","Describe the move. Make an original three-beat trial. Change only the momentum, then replay both.","Try it from the other side with the same controls."]:["Discovery","Which quiet detail made you stop scrolling?","Describe it in one sentence. Try it twice, changing a single detail. Keep the version that helps.","Can you make the same trick work somewhere else?"]}function g(e){let t=f(e?.source),n=m(e?.question);if(!t||!n)return null;let s=m(e.quote),[r,,u,l]=q(s+" "+n);return Object.freeze({v:1,source:t,quote:s,question:n,kind:r,experiment:u,transfer:l,outcome:m(e.outcome),decision:["try","keep","revise","drop"].includes(e.decision)?e.decision:"try"})}function O(e){return JSON.stringify({format:"spot-fieldbook/1",studies:e.slice(0,50).map(g).filter(Boolean)},null,2)}var o=e=>document.getElementById(e),T="fieldbook-v1",E=o("study"),j=o("archive"),d=new Set,k=o("source"),D=o("quote"),L=o("question"),S=o("outcome"),I=o("decision"),a=e=>{o("msg").textContent=e},A={source:k,quote:D,question:L,outcome:S,decision:I},i=[],p=-1,c=null,b=!1,x="",R=()=>{try{if((localStorage.getItem(T)||"")!==x)throw Error();let e=O(i);return localStorage.setItem(T,e),x=e,!0}catch{return a("Couldn\u2019t save. Check storage or reload after saving any changes in your other tab."),!1}};try{x=localStorage.getItem(T)||"",i=JSON.parse(x||'{"studies":[]}').studies.slice(0,50).map(g).filter(Boolean)}catch{a("Storage is unavailable. You can still try a question here.")}function U(){let e=f(k.value);o("jump").href=e||"https://x.com/home",o("jump").textContent=e?"View post \u2197":"Open X \u2197";let[t,n,s,r]=q(D.value+" "+L.value);o("ask").textContent=n,o("kind").textContent=t,o("try").textContent=s,o("transfer").textContent=r,o("count").textContent=i.length,o("save").textContent=p<0?"Keep in this notebook":"Update this study"}function v(e){E.hidden=e,j.hidden=!e,o("new").setAttribute("aria-pressed",String(!e)),o("book").setAttribute("aria-pressed",String(e)),a(""),U(),e&&F()}function h(e={},t=-1){p=t;for(let[n,s]of Object.entries(A))s.value=e[n]||(n==="decision"?"try":"");o("detail").open=!!e.outcome||t>=0,b=!1,v(!1)}function F(){let e=o("list");e.replaceChildren(),d.clear();function t(){o("download").disabled=o("erase").disabled=d.size===0}function n(s,r,u=""){let l=document.createElement(r);return l.textContent=u,s.append(l),l}i.length||n(e,"p","Your first question can start with one post."),i.forEach((s,r)=>{let u=n(e,"article"),l=n(u,"label"),y=n(l,"input");y.type="checkbox",y.onchange=()=>{y.checked?d.add(r):d.delete(r),t()},n(l,"span","  "+s.kind+"  /  "+s.decision),n(u,"h2",s.question),s.outcome&&n(u,"p",s.outcome);let w=n(u,"div");w.className="row";let C=n(w,"a","View post \u2197");C.href=s.source,C.target="_blank",C.rel="noopener noreferrer",n(w,"button","Continue").onclick=()=>{if(b){B(s,r);return}h(s,r)}}),t()}function B(e,t=-1){if(!b&&!c){h(e,t);return}c={n:e,i:t},o("pending").hidden=!1}function z(){c=null,o("pending").hidden=!0}o("ignore").onclick=z;o("switch").onclick=()=>{c&&h(c.n,c.i),z()};o("book").onclick=()=>v(!0);o("new").onclick=()=>v(!1);o("reset").onclick=()=>h();E.oninput=()=>{b=!0,a(""),U()};o("save").onclick=()=>{let e=g({source:k.value,quote:D.value,question:L.value.trim()||o("ask").textContent,outcome:S.value,decision:I.value});if(!e){a("Use a link to one post, such as x.com/name/status/123."),k.focus();return}if(!e.outcome&&e.decision!=="try"){o("detail").open=!0,a("Add your result before choosing what to keep."),S.focus();return}let t=i.slice(),n=p<0?i.findIndex(s=>s.source===e.source&&s.question===e.question):p;if(n>=0)i[n]=e;else if(i.length>=50){a("This notebook holds 50 studies. Export or remove a few first.");return}else i.unshift(e);if(!R()){i=t;return}h(),a("Saved on this device. Open Notebook to continue or export.")};o("download").onclick=()=>{let e=i.filter((s,r)=>d.has(r));if(!e.length)return;let t=URL.createObjectURL(new Blob([O(e)],{type:"application/json"})),n=document.createElement("a");n.href=t,n.download="X-marks-the-spot.json",n.click(),setTimeout(()=>URL.revokeObjectURL(t),2e4),a("Your export includes selected links, excerpts, questions and results. Keep it private.")};o("erase").onclick=()=>{if(!d.size||!confirm("Remove "+d.size+" selected studies from this browser?"))return;let e=i;if(i=i.filter((t,n)=>!d.has(n)),!R()){i=e;return}p>=0&&(p=i.indexOf(e[p])),c?.i>=0&&(c.i=i.indexOf(e[c.i])),v(!0)};for(let e of["dragover","drop"])document.addEventListener(e,t=>{if(t.preventDefault(),e!=="drop")return;let n=f(t.dataTransfer.getData("text/uri-list").split(`
+`)[0])||f(t.dataTransfer.getData("text/plain"));n?B({source:n}):a("Drop a link to one post. Text can go in the detail box.")});U();async function N(){if(!globalThis.chrome?.storage?.session||location.protocol!=="chrome-extension:")return;o("lede").textContent="On an open X post, select a detail and right-click \u201CX marks the spot\u201D. Only your selection and the post link come here.";let e="mark"+(await chrome.windows.getCurrent()).id,t=-1;function n(s){!s||s.at<=t||!f(s.source)||(t=s.at,Date.now()-s.at<6e5&&B(s),chrome.storage.session.remove(e),chrome.action.setBadgeText({text:""}))}chrome.storage.onChanged.addListener((s,r)=>{r==="session"&&n(s[e]?.newValue)}),n((await chrome.storage.session.get(e))[e])}N().catch(()=>a("Paste a post link to start."));})();
+</script></body></html>

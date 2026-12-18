@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080e16">
+<meta name="color-scheme" content="dark">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src blob: data:; media-src data:; frame-src 'self' about:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="A little television you can play together. Free passage on the night ferry.">
+<title>Interdimensional Cable · The Night Ferry</title>
+<style>/*SKIN*/</style>
+</head><body>
+<main id="set" aria-label="Interdimensional Cable">
+  <div id="fallback" hidden></div>
+  <canvas id="field" aria-label="The Night Ferry. Tap the water to play a note or drag to steer the boat."></canvas>
+  <canvas id="traces" aria-hidden="true"></canvas>
+  <div id="shade"></div><div id="cut"></div>
+  <header>
+    <div class="wordmark">
+      <svg viewBox="0 0 54 48" width="49" aria-hidden="true" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"><path d="M9 9Q26 6 45 9Q51 10 51 23T45 38Q27 41 9 38Q3 37 3 23T9 9ZM21 8 14 1M27 8 38 1M11 42H43"/><path d="M9 27Q15 22 21 27T33 27M21 14Q22 19 28 20Q22 21 21 26Q20 21 14 20Q20 19 21 14"/><circle cx="42" cy="19" r="2.3"/><circle cx="42" cy="27" r="2.3"/></svg>
+      <span>Interdimensional<br><i>Cable</i></span>
+    </div>
+    <div class="cluster"><button id="sound" aria-pressed="false">Sound off</button><button id="menu">Channels <span aria-hidden="true">☰</span></button></div>
+  </header>
+  <div class="dial" hidden><span id="number">01</span><div><b id="program">The Night Ferry</b><span id="meta"></span></div></div>
+  <div id="score" hidden></div>
+  <div id="intro">
+    <div class="row"><button class="primary" id="play" aria-label="Tune in with sound"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3 22 12 6 21Z" fill="currentColor"/></svg>Tune in</button><button id="ride">Play silently</button></div>
+  </div>
+  <div id="flash" role="status"></div>
+  <div id="words" aria-live="off" hidden></div>
+  <div id="flight" hidden>
+    <div id="hint"></div>
+    <div class="row film">
+      <button id="pause" title="Play or pause [Space]" aria-label="Pause">Ⅱ</button>
+      <span id="elapsed">0:00</span>
+      <input type="range" id="reel" aria-label="Rewind the crossing" min="0" max="11999" value="0" step="1">
+      <span>1:40</span>
+      <button id="cc" aria-label="Story captions" aria-pressed="true">CC</button>
+      <button id="max" title="Fullscreen [F]" aria-label="Fullscreen"><svg viewBox="0 0 24 24" width="17" height="17" stroke="currentColor" stroke-width="2" fill="none" aria-hidden="true"><path d="M3 9V3H9M15 3H21V9M21 15V21H15M9 21H3V15"/></svg></button>
+    </div>
+    <div class="row controls">
+      <div class="lens" role="group" aria-label="Camera"><button data-lens="sky">Ferry</button><button data-lens="guide">Pilot</button><button data-lens="clock">Time</button></div>
+      <button id="coast">Steer</button><button id="rise" title="Fly into the nearest wall [B]">Bounce</button>
+    </div>
+  </div>
+</main>
+<aside id="visitor" hidden aria-label="Visiting another world"></aside>
+<dialog id="panel" aria-labelledby="caption"><div class="bar"><button id="back" aria-label="Back to guide">‹</button><h2 id="caption">Channels</h2><button id="close" aria-label="Close">×</button></div><div id="page"></div></dialog>
+<!--studio-score-->
+<!--station--><script>/*ENGINE*/</script></body></html>

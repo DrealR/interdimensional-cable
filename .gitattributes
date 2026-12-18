@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.jpg binary
+/play.html -diff linguist-generated=true
+/index.html -diff linguist-generated=true
+/bell.html -diff linguist-generated=true
+/guest.html -diff linguist-generated=true
+/spot.html -diff linguist-generated=true

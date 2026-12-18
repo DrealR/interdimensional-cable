@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#050d16">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src data: blob:; media-src data: blob:; frame-src about:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Chimera</title>
+<style>/*VEIL*/</style>
+</head>
+<body>
+<main id="scene" aria-label="Chimera • one place to play"></main>
+<div id="vignette"></div>
+<div id="between"><div id="horizon"></div><div id="reflection"></div><div class="swell"></div></div>
+<canvas id="found" aria-hidden="true"></canvas>
+<div id="introduction" role="status" aria-live="polite">
+ <div class="rays" aria-hidden="true"></div>
+ <b id="chapter"></b><span id="lead"></span>
+</div>
+<div id="whisper" role="status" aria-live="polite"></div>
+<button id="star" aria-label="Speak to Chimera. Press slash to type" aria-keyshortcuts="/" title="Speak to Chimera   /">
+<svg viewBox="0 0 48 48" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-linecap="round"><path d="M6 21 C6 5 42 5 42 22 C42 38 21 40 14 36 L7 40 L9 31" opacity=".57"/><path d="M24 9 Q25 21 36 22 Q25 23 24 35 Q23 23 12 22 Q23 21 24 9" fill="currentColor"/><circle cx="35" cy="12" r="1.4" fill="currentColor"/></g></svg>
+</button>
+<section id="charge" hidden aria-label="Casting a change" role="status"><strong id="proposal"></strong><span id="reason"></span><i><i id="progress"></i></i><div id="answer"></div></section>
+<aside id="riddle" hidden aria-label="Answer the ferry">
+ <p id="echo-line" role="status" aria-live="polite"></p>
+ <div id="echo-keys"></div>
+ <button type="button" id="echo-hide" aria-label="Let the song fade">×</button>
+</aside>
+<div id="listen" hidden>
+ <div id="wash"></div>
+ <section id="breath" role="dialog" aria-modal="true" aria-label="Tell Chimera where to take you">
+  <aside id="help" hidden></aside>
+  <div id="response" role="status"></div>
+  <div id="line">
+   <button id="leave" aria-label="Return to the scene">×</button>
+   <input id="say" type="text" maxlength="100" aria-label="Your words" placeholder="Where to?" autocomplete="off" autocapitalize="sentences" autocorrect="off" spellcheck="false" enterkeyhint="send">
+   <button id="send" aria-label="Cast" title="Press Return"><svg viewBox="0 0 28 28" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"><path d="M5 14h17m-7-7 7 7-7 7"/></svg></button>
+  </div>
+  <nav id="prompts" aria-label="Things to say"></nav>
+ </section>
+</div>
+<!--READING-EDITION-->
+<dialog id="library" aria-label="Chimera reading room">
+ <header><em>The Book</em><button id="shelve" type="button">Back to play&nbsp; ×</button></header>
+ <div id="binding">
+  <nav aria-label="Chapters">
+   <div id="reading-info" role="status"></div>
+   <div id="library-search" hidden>
+    <input id="finder" type="search" maxlength="100" autocomplete="off" spellcheck="false" aria-label="Find a chapter" placeholder="A title, phrase or reference">
+    <div><button id="earlier" aria-label="Previous chapters">←</button><span id="how-many"></span><button id="later" aria-label="Next chapters">→</button></div>
+   </div>
+   <div id="shelf"></div>
+   <button id="more-pages" hidden>Open the full private Book</button>
+   <button id="nearby" hidden>Return to the eight chapters</button>
+  </nav>
+  <article id="folio" tabindex="0"></article>
+ </div>
+</dialog>
+<dialog id="passage" aria-labelledby="callout"><!--INVITATION--></dialog>
+<noscript>This local player needs JavaScript.</noscript>
+<script id="reels" type="application/json">/*REELS*/</script>
+<script>/*STAGE*/</script>
+</body>
+</html>

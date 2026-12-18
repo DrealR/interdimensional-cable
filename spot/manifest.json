@@ -1,0 +1,12 @@
+{
+ "manifest_version": 3,
+ "name": "X marks the spot · Fieldbook",
+ "version": "0.1.0",
+ "description": "Keep a question from a post you choose. No feed access, accounts or page scripts.",
+ "minimum_chrome_version": "116",
+ "permissions": ["contextMenus", "sidePanel", "storage"],
+ "action": {"default_title": "Show the fieldbook"},
+ "background": {"service_worker": "menu.js", "type": "module"},
+ "side_panel": {"default_path": "panel.html"},
+ "content_security_policy": {"extension_pages": "script-src 'self'; object-src 'none'; connect-src 'none'; img-src 'self' data:; base-uri 'none'; form-action 'none'"}
+}

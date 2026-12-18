@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>X marks the spot · Fieldbook</title>
+<link rel="stylesheet" href="panel.css">
+</head>
+<body>
+<main>
+<header><div class="eyebrow"><i></i> FIELD NOTES <span>01</span></div>
+<div class="sky" aria-hidden="true"><svg viewBox="0 0 400 102" fill="none">
+<g stroke="currentColor" stroke-width=".7"><path d="M-20 87Q65 32 151 72T309 47Q356 11 430 23"/><path d="M-20 93Q61 42 149 78T308 54Q358 18 430 29"/><path d="M-20 96Q44 52 142 83T310 61Q367 23 430 37"/></g>
+<path stroke="#ffcc86" stroke-width=".8" d="M-20 72Q57 96 119 42T275 46Q314 89 436 17" stroke-dasharray="3 6"/>
+<g class="beacon"><path fill="#ffe4a9" d="m119 26 3 13 11 3-11 3-3 13-3-13-11-3 11-3z"/><circle cx="119" cy="42" r="21" stroke="#ffce82" opacity=".5"/></g>
+<path fill="#abefe6" d="m278 32 2 10 10 2-10 3-2 9-2-9-11-3 11-2z"/>
+<path stroke="#ffc477" stroke-width="2" d="m332 45 12 15m-14-2 16-12"/>
+</svg></div>
+<h1>X marks the spot</h1>
+<p id="lede">Drag a post link here or paste it below. Leave the rest of your feed where it is.</p>
+</header>
+<nav><button id="new" aria-pressed="true">A discovery</button><button id="book" aria-pressed="false">Notebook <span id="count">0</span></button></nav>
+<div id="msg" role="status"></div>
+<div id="pending" hidden><span>Another spot is waiting.</span> <button id="switch">Replace draft</button><button id="ignore">Dismiss</button></div>
+<section id="study">
+<div class="field"><label for="source">Post on X</label><a id="jump" href="https://x.com/home" rel="noreferrer noopener" target="_blank">Open X ↗</a></div>
+<input type="url" id="source" autocomplete="off" spellcheck="false" placeholder="https://x.com/…/status/…" maxlength="2048">
+<label for="quote">What caught your eye?</label><textarea id="quote" maxlength="420" placeholder="A detail, a claim, or a few words you selected…" rows="3"></textarea>
+<article>
+<div class="eyebrow"><b>Chai</b> <span id="kind">Discovery</span></div>
+<h2 id="ask"></h2><label for="question" class="sr">Your question</label><textarea id="question" rows="2" placeholder="Write a question or keep Chai’s." maxlength="420"></textarea>
+<div class="eyebrow"><b>Mei</b> <span>One experiment</span></div><p id="try"></p>
+<details id="detail"><summary>What happened?</summary><label for="outcome">Result</label><textarea id="outcome" maxlength="420" rows="3"></textarea>
+<label for="decision">Next move</label>
+<select id="decision"><option value="try">Try it</option><option value="revise">Revise and repeat</option><option value="keep">Keep it</option><option value="drop">Let it go</option></select>
+<p id="transfer"></p></details>
+</article>
+<div class="row"><button class="primary" id="save">Keep in this notebook</button><button id="reset">Clear</button></div>
+</section>
+<section id="archive" hidden><div id="list"></div>
+<div class="row"><button id="download">Export selected</button><button id="erase">Remove selected</button></div></section>
+<footer>Private by default. The prompts use local rules. No post is fetched or verified. Saved notes stay in this browser. Export only what you want to share.</footer>
+</main>
+<script type="module" src="panel.js"></script></body></html>

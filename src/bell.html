@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#081627">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; media-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Skybreak · Interdimensional Cable</title>
+<style>/*STYLE*/</style>
+</head>
+<body>
+<main id="stage" class="home">
+<img id="poster" alt="">
+<canvas aria-hidden="true" id="world"></canvas><canvas aria-hidden="true" id="flare"></canvas>
+<div class="mist"></div>
+<nav id="nav">
+ <a id="home" href="./index.html" aria-label="Return to the Night Ferry">‹ <span>Night ferry</span></a>
+ <div class="buttons">
+ <button id="sound">Sound off</button><button id="keys">Controls</button><button id="hop" hidden>Channels</button><button id="pause" hidden>Pause</button>
+ </div>
+</nav>
+<div id="title">
+ <div class="stamp"><i></i> Interdimensional Cable &nbsp; / &nbsp; 11 <i></i></div>
+ <h1>Skybreak</h1>
+ <p>Chai <em>vs</em> Mei</p>
+</div>
+<section id="start" aria-label="Choose a match">
+ <strong id="signal" role="status">Opening the sky…</strong>
+ <div class="buttons">
+  <button class="main" id="pair" disabled>Two players ▸</button>
+  <button id="solo" disabled>Solo</button>
+  <button id="show" disabled>Watch</button>
+ </div>
+ <p id="mates">Rush in. Hold strike. Take it to the sky.</p>
+</section>
+<section id="hud" hidden aria-label="Match">
+ <div class="side" id="side0"><div><strong>Chai</strong><span id="score0">0</span></div><div class="hp"><div id="health0"></div></div><div class="bar"><div id="guard0"></div></div><small id="status0">PLAYER 1</small></div>
+ <div class="shared"><b id="time">90</b><div class="fuel" aria-label="Shared light reserve" id="fuel"></div><small id="fuelText">Shared light</small></div>
+ <div class="side" id="side1"><div><span id="score1">0</span><strong>Mei</strong></div><div class="hp"><div id="health1"></div></div><div class="bar"><div id="guard1"></div></div><small id="status1">PLAYER 2</small></div>
+</section>
+<div id="announce" hidden role="status"></div>
+<div id="watch" hidden></div>
+<footer id="info" hidden>
+ <div id="kit0" class="kit"></div>
+ <div class="lamps"><div id="houses"></div><small id="town"></small></div>
+ <div id="kit1" class="kit"></div>
+</footer>
+<div id="touch" hidden></div>
+<section id="finish" hidden aria-label="End of round">
+ <small id="towns"></small>
+ <h2 id="winner" tabindex="-1"></h2><p id="reason"></p>
+ <div class="buttons">
+  <button class="main" id="again">Rematch</button><button id="replay">Slow replay</button>
+  <a id="deliver" hidden href="./index.html">Take the ferry</a><button id="stats">What changed?</button><button id="lab">Help test</button><button id="desk">Main menu</button>
+ </div>
+</section>
+<aside id="film" hidden><button id="step">Ⅱ</button><input type="range" aria-label="Scrub the last exchange" id="scrub" min="0" value="0"><span id="slow"></span><button id="return">Done</button></aside>
+</main>
+<dialog id="cards" aria-labelledby="cardTitle">
+<div class="head"><h2 id="cardTitle"></h2><button id="close" aria-label="Close">×</button></div>
+<div id="sheet"></div>
+</dialog>
+<!--station--><script>/*PLAY*/</script></body></html>
