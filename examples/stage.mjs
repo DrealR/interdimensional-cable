@@ -1,4 +1,5 @@
 import {paper} from './invitation.mjs'
+import {playerNotice} from './notice.mjs'
 import {createRequire} from 'node:module'
 import {readFileSync,writeFileSync,renameSync} from 'node:fs'
 import {join,delimiter} from 'node:path'
@@ -23,8 +24,7 @@ export function movie(images){
    target:['safari16','chrome109']}).outputFiles[0].text.replace(/<\/script/gi,'<\\/script')
  return read('src/veil.html').replace('/*VEIL*/',()=>read('src/veil.css')+'\n'+read('src/invitation.css'))
   .replace('<!--INVITATION-->',paper)
-  .replace('/*STAGE*/',()=>script).replace('/*REELS*/',()=>JSON.stringify(reels).replaceAll('<','\\u003c'))+
-  '\n<!-- Three.js\n'+read('THREE-LICENSE.txt').trim()+'\n-->\n'
+  .replace('/*STAGE*/',()=>script).replace('/*REELS*/',()=>JSON.stringify(reels).replaceAll('<','\\u003c'))+playerNotice
 }
 export function broadcast(){
  const result=movie({duel:read('bell.html'),ferry:read('index.html'),shore:read('guest.html')})

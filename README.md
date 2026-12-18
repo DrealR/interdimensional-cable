@@ -8,7 +8,7 @@ Because you can sit beside someone.
 
 Play in the same sky, change the channel and listen for the part of the last world that came with you. This is a small, playable experiment in building a shared world out of independent games.
 
-[**Download the player**](https://github.com/DrealR/interdimensional-cable/raw/refs/heads/main/play.html) · [Get the source](https://github.com/DrealR/interdimensional-cable/archive/refs/heads/main.zip) · [Make a channel](docs/channel.md)
+[**Download the player**](https://github.com/DrealR/interdimensional-cable/releases/latest/download/play.html) · [Get the source ZIP](https://github.com/DrealR/interdimensional-cable/archive/refs/heads/main.zip) · [Make a channel](docs/channel.md)
 
 ## Your first crossing
 

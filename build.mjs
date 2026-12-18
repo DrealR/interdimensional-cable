@@ -1,4 +1,5 @@
 import './examples/fieldbook.mjs'
+import {cableNotice,playerNotice} from './examples/notice.mjs'
 import {createRequire} from 'node:module'
 import {readFileSync,writeFileSync} from 'node:fs'
 import {fileURLToPath} from 'node:url'
@@ -14,7 +15,7 @@ const compile=(contents,name)=>buildSync({
  minify:true,legalComments:'none',loader:{'.jpg':'dataurl','.html':'text'}
 }).outputFiles[0].text.replace(/<\/script/gi,'<\\/script')
 const bell=read('bell.html').replace('/*STYLE*/',()=>read('bell.css')).replace('/*PLAY*/',()=>compile("import './src/bell.js'",'bell.js'))
-const guest=read('shore.html').replace('/*GUEST*/',()=>compile(read('shore.js'),'shore.js'))
+const guest=read('shore.html').replace('/*GUEST*/',()=>compile(read('shore.js'),'shore.js'))+cableNotice
 const entry=`
  import {unpack} from './src/keepsake.mjs'
  import * as dial from './src/dial.mjs'
@@ -36,11 +37,9 @@ const entry=`
  const guestPage=${JSON.stringify(guest)}
  `+read('receiver.js')
 const script=compile(entry,'receiver.js')
-const licence=readFileSync(join(root,'THREE-LICENSE.txt'),'utf8').trim()
-const html=read('shell.html').replace('/*SKIN*/',()=>read('skin.css')).replace('/*ENGINE*/',()=>script)+
-  '\n<!-- Three.js\n'+licence+'\n-->\n'
+const html=read('shell.html').replace('/*SKIN*/',()=>read('skin.css')).replace('/*ENGINE*/',()=>script)+playerNotice
 const ring=join(root,'bell.html')
-const courtPage=bell+'\n<!-- Three.js\n'+licence+'\n-->\n'
+const courtPage=bell+playerNotice
 if(process.argv.includes('--check')){
  if(courtPage!==readFileSync(ring,'utf8'))throw Error('Rebuild the bell court')
 }else writeFileSync(ring,courtPage)
